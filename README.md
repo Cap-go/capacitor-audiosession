@@ -104,8 +104,6 @@ npx cap sync
 
 For now this plugin works only in Capacitor 4.0+.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -116,6 +114,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-native-audio`](https://github.com/Cap-go/capacitor-native-audio) ([docs](https://capgo.app/docs/plugins/native-audio/)) — Need more than Querying & overriding audio output routes and listening to audio route changes & interruptions? `@capgo/capacitor-native-audio` includes this plus Full native audio playback engine, preloading, playlists/queues, background playback, and lockscreen notifications.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
