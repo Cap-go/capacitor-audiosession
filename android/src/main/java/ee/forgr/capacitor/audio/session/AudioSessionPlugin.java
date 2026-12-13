@@ -16,7 +16,7 @@ import org.json.JSONObject;
 
 @CapacitorPlugin(name = "AudioSession")
 public class AudioSessionPlugin extends Plugin {
-    private final String pluginVersion = "9.0.0";
+    private final String pluginVersion = "9.0.1";
 
     public static String LOG_TAG = "CapgoAudioSession";
 
